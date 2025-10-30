@@ -1,0 +1,2 @@
+# pacmini1
+pcman
